@@ -1,0 +1,22 @@
+{
+  "name": "contratos-app",
+  "version": "1.0.0",
+  "description": "Generador de cuentas de cobro e informes RAP Caribe / Gobernación del Atlántico",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "docx": "^9.6.1",
+    "express": "^5.2.1",
+    "jszip": "^3.10.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
